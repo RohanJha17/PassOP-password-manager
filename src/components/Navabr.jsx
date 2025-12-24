@@ -11,10 +11,16 @@ const Navabr = () => {
             </div>
 
             <div>
-                <button className='flex justify-center items-center gap-2 bg-green-500 hover:bg-green-600 py-2 px-4 rounded-full cursor-pointer ring-1 ring-black'>
-                    <img className='w-6' src="/icons/github.svg" alt="github logo" />
-                    <span className='font-semibold text-[16px]'>GitHub</span>
-                </button>
+                <a
+                    href="https://github.com/RohanJha17"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex justify-center items-center gap-2 bg-green-500 hover:bg-green-600 py-2 px-4 rounded-full cursor-pointer ring-1 ring-black"
+                    >
+                    <img className="w-6" src="/icons/github.svg" alt="github logo" />
+                    <span className="font-semibold text-[16px]">GitHub</span>
+                </a>
+
             </div>
         </div>
     </nav>
